@@ -1,0 +1,7 @@
+{
+  "name": "german-restaurant",
+  "version": "1.0.0",
+  "description": "Bilingual (EN/AR) restaurant website concept. Vanilla HTML, CSS and JavaScript.",
+  "scripts": { "start": "npx serve ." },
+  "license": "MIT"
+}

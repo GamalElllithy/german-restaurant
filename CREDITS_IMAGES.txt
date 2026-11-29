@@ -1,0 +1,41 @@
+Photos from Pexels (free to use under the Pexels License, https://www.pexels.com/license/).
+
+hero: https://www.pexels.com/photo/37336821/
+chef: https://www.pexels.com/photo/7205249/
+interior: https://www.pexels.com/photo/19658075/
+table: https://www.pexels.com/photo/37298780/
+setting: https://www.pexels.com/photo/32793298/
+flame: https://www.pexels.com/photo/6897406/
+soup: https://www.pexels.com/photo/14774701/
+caesar: https://www.pexels.com/photo/12557608/
+shrimp: https://www.pexels.com/photo/36929077/
+fries: https://www.pexels.com/photo/9328478/
+steak: https://www.pexels.com/photo/299348/
+burger: https://www.pexels.com/photo/18595309/
+ribs: https://www.pexels.com/photo/37336821/
+lamb: https://www.pexels.com/photo/8862757/
+salmon: https://www.pexels.com/photo/39022501/
+chicken: https://www.pexels.com/photo/34463131/
+pizza: https://www.pexels.com/photo/36602166/
+pomodoro: https://www.pexels.com/photo/36430169/
+pesto: https://www.pexels.com/photo/4162492/
+risotto: https://www.pexels.com/photo/7636374/
+choc: https://www.pexels.com/photo/29978692/
+opera: https://www.pexels.com/photo/34712611/
+cheesecake: https://www.pexels.com/photo/21424384/
+tiramisu: https://www.pexels.com/photo/35595680/
+cocktails: https://www.pexels.com/photo/33013718/
+martini: https://www.pexels.com/photo/8941706/
+latte: https://www.pexels.com/photo/15023135/
+
+Added for German Restaurant (Pexels License):
+moon_dinner: https://www.pexels.com/photo/11196769/
+moon_table: https://www.pexels.com/photo/21775089/
+moon_pier: https://www.pexels.com/photo/17461431/
+moon: https://www.pexels.com/photo/8488611/
+stars: https://www.pexels.com/photo/20548700/
+paris_sunset: https://www.pexels.com/photo/15576446/
+paris_orange: https://www.pexels.com/photo/40083980/
+paris_terrace: https://www.pexels.com/photo/13529323/
+paris_river: https://www.pexels.com/photo/35415045/
+paris_cafe: https://www.pexels.com/photo/33679534/
