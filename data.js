@@ -1,5 +1,5 @@
 window.GR = {
-  wa: '201069770082',
+  wa: '201000000000',
   categories: [
     { id: 'starters', en: 'Starters', ar: 'مقبلات' },
     { id: 'mains', en: 'Mains', ar: 'الأطباق الرئيسية' },
@@ -54,9 +54,9 @@ window.GR = {
       den: 'Velvety milk over a double ristretto.', dar: 'حليب مخملي فوق ريستريتو مزدوج.' }
   ],
   branches: [
-    { id: 'zam', lat: 30.0626, lng: 31.2197, en: 'Zamalek', ar: 'الزمالك', aen: '12 Hassan Sabry St, Zamalek, Cairo', aar: '١٢ شارع حسن صبري، الزمالك، القاهرة', phone: '+20 106 977 0082' },
-    { id: 'nc', lat: 30.0074, lng: 31.4913, en: 'New Cairo', ar: 'القاهرة الجديدة', aen: '90th Street, Fifth Settlement, New Cairo', aar: 'التسعين الشمالي، التجمع الخامس، القاهرة الجديدة', phone: '+20 106 977 0082' },
-    { id: 'sz', lat: 30.0131, lng: 30.9876, en: 'Sheikh Zayed', ar: 'الشيخ زايد', aen: 'Arkan Plaza, 26th of July Corridor, Sheikh Zayed', aar: 'أركان بلازا، محور ٢٦ يوليو، الشيخ زايد', phone: '+20 106 977 0082' }
+    { id: 'zam', lat: 30.0626, lng: 31.2197, en: 'Zamalek', ar: 'الزمالك', aen: '12 Hassan Sabry St, Zamalek, Cairo', aar: '١٢ شارع حسن صبري، الزمالك، القاهرة', phone: '+20 100 000 0000' },
+    { id: 'nc', lat: 30.0074, lng: 31.4913, en: 'New Cairo', ar: 'القاهرة الجديدة', aen: '90th Street, Fifth Settlement, New Cairo', aar: 'التسعين الشمالي، التجمع الخامس، القاهرة الجديدة', phone: '+20 100 000 0000' },
+    { id: 'sz', lat: 30.0131, lng: 30.9876, en: 'Sheikh Zayed', ar: 'الشيخ زايد', aen: 'Arkan Plaza, 26th of July Corridor, Sheikh Zayed', aar: 'أركان بلازا، محور ٢٦ يوليو، الشيخ زايد', phone: '+20 100 000 0000' }
   ],
   hours: [
     { d: 6, en: 'Saturday', ar: 'السبت', o: '13:00', c: '01:00' },
